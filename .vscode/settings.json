@@ -1,0 +1,11 @@
+{
+  "python.languageServer": "Pylance",
+  "python.analysis.autoImportCompletions": true,
+  "python.analysis.typeCheckingMode": "off",
+  "python.analysis.useLibraryCodeForTypes": true,
+  "editor.suggest.snippetsPreventQuickSuggestions": false,
+  "editor.suggest.showFunctions": true,
+  "editor.suggest.showMethods": true,
+  "editor.suggest.showClasses": true,
+  "editor.suggest.showModules": true
+}
